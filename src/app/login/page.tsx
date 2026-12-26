@@ -11,6 +11,7 @@ import { Input } from '@/components/ui/input';
 import { authClient, signIn } from '@/lib/auth-client';
 import { cn } from '@/lib/utils';
 
+
 const PASSWORD_AUTH = process.env.NODE_ENV !== 'production';
 const MIN_PASSWORD = 8;
 
